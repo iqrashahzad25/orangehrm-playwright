@@ -1,0 +1,7 @@
+node_modules/
+reports/html/
+reports/test-artifacts/
+reports/results.json
+test-results/
+playwright-report/
+.env

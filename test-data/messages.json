@@ -1,0 +1,11 @@
+{
+  "invalidCredentials": "Invalid credentials",
+  "required": "Required",
+  "saved": "Successfully Saved",
+  "resetSent": "Reset Password link sent successfully",
+  "noRecords": "No Records Found",
+  "max30": "Should not exceed 30 characters",
+  "max10": "Should not exceed 10 characters",
+  "usernameMin5": "Should be at least 5 characters",
+  "passwordMin7": "Should have at least 7 characters"
+}

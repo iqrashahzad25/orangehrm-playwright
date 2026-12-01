@@ -1,0 +1,19 @@
+{
+  "valid": { "firstName": "John", "lastName": "Tester" },
+  "withLogin": {
+    "firstName": "Jane",
+    "lastName": "Tester",
+    "usernamePrefix": "jane.t",
+    "password": "Test@12345"
+  },
+  "emptyFirstName": { "firstName": "", "lastName": "Tester" },
+  "bva": {
+    "firstName30": "Abcdefghijklmnopqrstuvwxyzabcd",
+    "firstName31": "Abcdefghijklmnopqrstuvwxyzabcde",
+    "employeeId11": "12345678901",
+    "username4": "abcd",
+    "password6": "Ab1@xy",
+    "validPassword": "Test@12345",
+    "validUsernamePrefix": "john.t"
+  }
+}
